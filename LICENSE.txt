@@ -1,0 +1,35 @@
+LICENSE AGREEMENT
+
+Copyright (c) 2026 Prakash Prajapati
+
+All rights reserved.
+
+This product is a digital React Admin Dashboard UI Template.
+
+By purchasing this product, you are granted a non-exclusive, non-transferable license to use this template for:
+
+Personal projects
+
+Client projects
+
+Commercial applications
+
+You are allowed to modify the template according to your needs.
+
+You are NOT allowed to:
+
+Resell, redistribute, or sublicense the template
+
+Share the source files publicly
+
+Upload it to marketplaces
+
+Claim the design or code as your own
+
+Distribute the files for free
+
+This license applies to one purchaser only. Sharing with third parties is strictly prohibited.
+
+This template is provided "as is", without warranty of any kind. The author shall not be held liable for any damages arising from the use of this product.
+
+For support inquiries, contact: prakashprajapati97929@gmail.com
